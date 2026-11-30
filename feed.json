@@ -1,9 +1,67 @@
 {
-  "built": "2026-11-29T09:27:59.277Z",
-  "today": "2026-11-29",
+  "built": "2026-11-30T01:49:21.712Z",
+  "today": "2026-11-30",
   "timezone": "Europe/London",
-  "count": 176,
+  "count": 178,
   "items": [
+    {
+      "path": "reports/2026-11-30-briefing.html",
+      "kind": "report",
+      "topic": "Briefing",
+      "headline": "The briefing: Monday 30 November",
+      "standfirst": "Benefit payments will go ahead today despite the DWP cyber attack, a minister says · Typical energy bills on standard tariffs will rise by a quarter on 1 January · US forces drove off about six drones over RAF Lakenheath in Suffolk · Spa…",
+      "date": "2026-11-30",
+      "updated": "",
+      "read": "~3 min",
+      "thumb": "",
+      "stat": "",
+      "statUnit": "",
+      "statLabel": "",
+      "mask": "",
+      "format": "briefing",
+      "stories": [
+        {
+          "id": "dwp-cyber-attack",
+          "h": "Benefit payments will go ahead today despite the DWP cyber attack, a minister says",
+          "t": "Society"
+        },
+        {
+          "id": "energy-bills",
+          "h": "Typical energy bills on standard tariffs will rise by a quarter on 1 January",
+          "t": "Economy"
+        },
+        {
+          "id": "iran-war",
+          "h": "US forces drove off about six drones over RAF Lakenheath in Suffolk",
+          "t": "World"
+        },
+        {
+          "id": "spain-election",
+          "h": "Spain’s conservatives win the election and will need the far right to govern",
+          "t": "World"
+        },
+        {
+          "id": "falklands-oil",
+          "h": "UN sea tribunal rejects Argentina’s bid to halt oil drilling off the Falklands",
+          "t": "World"
+        }
+      ]
+    },
+    {
+      "path": "reports/2026-11-30-energy-price-cap-january-rise.html",
+      "kind": "report",
+      "topic": "Economy",
+      "headline": "Typical energy bills on standard tariffs will rise by a quarter on 1 January",
+      "standfirst": "Ofgem’s cap for a typical home goes from £1,723 to £2,166 a year as the war in the Middle East pushes up gas prices. The government’s one-off £100 payment goes to up to 20 million households in England.",
+      "date": "2026-11-30",
+      "updated": "",
+      "read": "~5 min",
+      "thumb": "",
+      "stat": "£2,166",
+      "statUnit": "",
+      "statLabel": "energy bills",
+      "mask": ""
+    },
     {
       "path": "reports/2026-11-26-briefing.html",
       "kind": "report",
