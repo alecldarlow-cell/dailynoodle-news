@@ -1,9 +1,52 @@
 {
-  "built": "2026-12-01T18:06:21.452Z",
-  "today": "2026-12-01",
+  "built": "2026-12-02T01:36:15.368Z",
+  "today": "2026-12-02",
   "timezone": "Europe/London",
-  "count": 179,
+  "count": 180,
   "items": [
+    {
+      "path": "reports/2026-12-02-briefing.html",
+      "kind": "report",
+      "topic": "Briefing",
+      "headline": "The briefing: Wednesday 2 December",
+      "standfirst": "Touts will be banned from reselling gig, sport and theatre tickets for profit · Thames Water's lenders offer to write off £6.4bn of debt in a 'final' rescue bid · A new military command in Aldershot takes charge of defending the UK at ho…",
+      "date": "2026-12-02",
+      "updated": "",
+      "read": "~3 min",
+      "thumb": "",
+      "stat": "",
+      "statUnit": "",
+      "statLabel": "",
+      "mask": "",
+      "format": "briefing",
+      "stories": [
+        {
+          "id": "ticket-touting",
+          "h": "Touts will be banned from reselling gig, sport and theatre tickets for profit",
+          "t": "Society"
+        },
+        {
+          "id": "thames-water",
+          "h": "Thames Water's lenders offer to write off £6.4bn of debt in a 'final' rescue bid",
+          "t": "Economy"
+        },
+        {
+          "id": "uk-homeland-defence",
+          "h": "A new military command in Aldershot takes charge of defending the UK at home",
+          "t": "UK politics"
+        },
+        {
+          "id": "israel-election-2026",
+          "h": "Israel's opposition unites behind Gadi Eisenkot in a bid to replace Netanyahu",
+          "t": "World"
+        },
+        {
+          "id": "ukraine-war",
+          "h": "Russian strikes kill five in Ukraine; shrapnel hits the UK ambassador's Kyiv home",
+          "t": "World"
+        }
+      ]
+    },
     {
       "path": "reports/2026-12-01-briefing.html",
       "kind": "report",
