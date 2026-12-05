@@ -1,9 +1,52 @@
 {
-  "built": "2026-12-04T02:33:25.127Z",
-  "today": "2026-12-04",
+  "built": "2026-12-05T01:35:40.202Z",
+  "today": "2026-12-05",
   "timezone": "Europe/London",
-  "count": 183,
+  "count": 184,
   "items": [
+    {
+      "path": "reports/2026-12-05-briefing.html",
+      "kind": "report",
+      "topic": "Briefing",
+      "headline": "The briefing: Saturday 5 December",
+      "standfirst": "UK and France say a Burnham–Macron call cited by Russia is fake · The US objects to a possible UK plan to charge streaming viewers the BBC licence fee · Former miners will get about £18 a week more as the Treasury hands over £1.2bn · Net…",
+      "date": "2026-12-05",
+      "updated": "",
+      "read": "~3 min",
+      "thumb": "",
+      "stat": "",
+      "statUnit": "",
+      "statLabel": "",
+      "mask": "",
+      "format": "briefing",
+      "stories": [
+        {
+          "id": "ukraine-war",
+          "h": "UK and France say a Burnham–Macron call cited by Russia is fake",
+          "t": "World"
+        },
+        {
+          "id": "bbc-licence-fee",
+          "h": "The US objects to a possible UK plan to charge streaming viewers the BBC licence fee",
+          "t": "UK politics"
+        },
+        {
+          "id": "miners-pensions",
+          "h": "Former miners will get about £18 a week more as the Treasury hands over £1.2bn",
+          "t": "Economy"
+        },
+        {
+          "id": "israel-election-2026",
+          "h": "Netanyahu offers a 7 October inquiry for a unity deal as Eisenkot's deadline nears",
+          "t": "World"
+        },
+        {
+          "id": "russia-sarov-fire",
+          "h": "Five workers die in a fire at Russia's main nuclear weapons research centre",
+          "t": "World"
+        }
+      ]
+    },
     {
       "path": "reports/2026-12-04-briefing.html",
       "kind": "report",
