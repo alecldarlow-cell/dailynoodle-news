@@ -1,9 +1,52 @@
 {
-  "built": "2026-12-05T09:48:23.202Z",
-  "today": "2026-12-05",
+  "built": "2026-12-06T01:30:06.372Z",
+  "today": "2026-12-06",
   "timezone": "Europe/London",
-  "count": 184,
+  "count": 185,
   "items": [
+    {
+      "path": "reports/2026-12-06-briefing.html",
+      "kind": "report",
+      "topic": "Briefing",
+      "headline": "The briefing: Sunday 6 December",
+      "standfirst": "MI6's chief asks AI firms to let outside experts test models before release · Iran says five tankers were hit by explosions near the Strait of Hormuz · Briton Ryan Cornelius is home after 18 years held in Dubai · Hull and East Yorkshire…",
+      "date": "2026-12-06",
+      "updated": "",
+      "read": "~2 min",
+      "thumb": "",
+      "stat": "",
+      "statUnit": "",
+      "statLabel": "",
+      "mask": "",
+      "format": "briefing",
+      "stories": [
+        {
+          "id": "ai-safety",
+          "h": "MI6's chief asks AI firms to let outside experts test models before release",
+          "t": "AI"
+        },
+        {
+          "id": "iran-war",
+          "h": "Iran says five tankers were hit by explosions near the Strait of Hormuz",
+          "t": "World"
+        },
+        {
+          "id": "ryan-cornelius-uae",
+          "h": "Briton Ryan Cornelius is home after 18 years held in Dubai",
+          "t": "World"
+        },
+        {
+          "id": "reform-uk",
+          "h": "Hull and East Yorkshire mayor Luke Campbell quits Reform UK",
+          "t": "UK politics"
+        },
+        {
+          "id": "fort-hood-execution",
+          "h": "US Army executes Fort Hood gunman Nidal Hasan by firing squad",
+          "t": "World"
+        }
+      ]
+    },
     {
       "path": "reports/2026-12-05-briefing.html",
       "kind": "report",
