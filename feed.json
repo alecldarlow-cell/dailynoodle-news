@@ -1,9 +1,52 @@
 {
-  "built": "2026-12-06T09:29:01.010Z",
-  "today": "2026-12-06",
+  "built": "2026-12-07T01:32:51.657Z",
+  "today": "2026-12-07",
   "timezone": "Europe/London",
-  "count": 185,
+  "count": 186,
   "items": [
+    {
+      "path": "reports/2026-12-07-briefing.html",
+      "kind": "report",
+      "topic": "Briefing",
+      "headline": "The briefing: Monday 7 December",
+      "standfirst": "MPs hold their first vote today on the bill for the new UK–EU food and carbon deals · Gadi Eisenkot says he has formed a government to replace Netanyahu · Zelensky is in Britain for talks with Burnham and a summit on Crimea · 823 people…",
+      "date": "2026-12-07",
+      "updated": "",
+      "read": "~3 min",
+      "thumb": "",
+      "stat": "",
+      "statUnit": "",
+      "statLabel": "",
+      "mask": "",
+      "format": "briefing",
+      "stories": [
+        {
+          "id": "uk-eu-relations",
+          "h": "MPs hold their first vote today on the bill for the new UK–EU food and carbon deals",
+          "t": "UK politics"
+        },
+        {
+          "id": "israel-election-2026",
+          "h": "Gadi Eisenkot says he has formed a government to replace Netanyahu",
+          "t": "World"
+        },
+        {
+          "id": "ukraine-war",
+          "h": "Zelensky is in Britain for talks with Burnham and a summit on Crimea",
+          "t": "World"
+        },
+        {
+          "id": "channel-crossings",
+          "h": "823 people crossed the Channel in small boats on Saturday, the most in a day this year",
+          "t": "Immigration"
+        },
+        {
+          "id": "gaza-ceasefire",
+          "h": "Israel says it killed Hamas's military chief in a strike on Gaza City",
+          "t": "World"
+        }
+      ]
+    },
     {
       "path": "reports/2026-12-06-briefing.html",
       "kind": "report",
