@@ -1,9 +1,47 @@
 {
-  "built": "2026-12-07T10:32:23.800Z",
-  "today": "2026-12-07",
+  "built": "2026-12-08T01:35:07.447Z",
+  "today": "2026-12-08",
   "timezone": "Europe/London",
-  "count": 186,
+  "count": 187,
   "items": [
+    {
+      "path": "reports/2026-12-08-briefing.html",
+      "kind": "report",
+      "topic": "Briefing",
+      "headline": "The briefing: Tuesday 8 December",
+      "standfirst": "MPs back the bill for the new UK–EU food and carbon deals by 397 votes to 116 · Britain will give Ukraine more long-range cruise missiles from next month, Burnham says · Shop sales grew just 0.6% in November as Black Friday failed to giv…",
+      "date": "2026-12-08",
+      "updated": "",
+      "read": "~2 min",
+      "thumb": "",
+      "stat": "",
+      "statUnit": "",
+      "statLabel": "",
+      "mask": "",
+      "format": "briefing",
+      "stories": [
+        {
+          "id": "uk-eu-relations",
+          "h": "MPs back the bill for the new UK–EU food and carbon deals by 397 votes to 116",
+          "t": "UK politics"
+        },
+        {
+          "id": "ukraine-war",
+          "h": "Britain will give Ukraine more long-range cruise missiles from next month, Burnham says",
+          "t": "World"
+        },
+        {
+          "id": "uk-retail-sales",
+          "h": "Shop sales grew just 0.6% in November as Black Friday failed to give its usual lift",
+          "t": "Economy"
+        },
+        {
+          "id": "roman-space-telescope",
+          "h": "NASA releases the first images from its new Roman Space Telescope",
+          "t": "Science"
+        }
+      ]
+    },
     {
       "path": "reports/2026-12-07-briefing.html",
       "kind": "report",
