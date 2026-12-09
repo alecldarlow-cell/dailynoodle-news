@@ -1,9 +1,67 @@
 {
-  "built": "2026-12-08T12:23:26.179Z",
-  "today": "2026-12-08",
+  "built": "2026-12-09T01:47:31.854Z",
+  "today": "2026-12-09",
   "timezone": "Europe/London",
-  "count": 187,
+  "count": 189,
   "items": [
+    {
+      "path": "reports/2026-12-09-briefing.html",
+      "kind": "report",
+      "topic": "Briefing",
+      "headline": "The briefing: Wednesday 9 December",
+      "standfirst": "Ministers set 26 May 2027 as the start of the social media ban for under-16s · The Pentagon has drafted orders to halt Ukraine aid if the US government shuts down · MPs approve up to £3bn to start restoring the Palace of Westminster · Re…",
+      "date": "2026-12-09",
+      "updated": "",
+      "read": "~3 min",
+      "thumb": "",
+      "stat": "",
+      "statUnit": "",
+      "statLabel": "",
+      "mask": "",
+      "format": "briefing",
+      "stories": [
+        {
+          "id": "uk-social-media-ban",
+          "h": "Ministers set 26 May 2027 as the start of the social media ban for under-16s",
+          "t": "Society"
+        },
+        {
+          "id": "us-government-shutdown",
+          "h": "The Pentagon has drafted orders to halt Ukraine aid if the US government shuts down",
+          "t": "World"
+        },
+        {
+          "id": "westminster-restoration",
+          "h": "MPs approve up to £3bn to start restoring the Palace of Westminster",
+          "t": "UK politics"
+        },
+        {
+          "id": "uk-labour-market",
+          "h": "Recruiters say the jobs market weakened again in November",
+          "t": "Economy"
+        },
+        {
+          "id": "israel-election-2026",
+          "h": "A leading rabbi tells his party to advance talks to join Eisenkot's government",
+          "t": "World"
+        }
+      ]
+    },
+    {
+      "path": "reports/2026-12-09-under-16s-social-media-ban.html",
+      "kind": "report",
+      "topic": "Society",
+      "headline": "Ministers set 26 May 2027 as the start of the under-16s social media ban",
+      "standfirst": "TikTok, Instagram, YouTube and other platforms must keep under-16s off accounts from then or face fines of up to 10% of worldwide revenue. Two in five children aged 11 to 17 say they have already beaten an online age check.",
+      "date": "2026-12-09",
+      "updated": "",
+      "read": "~5 min",
+      "thumb": "",
+      "stat": "26",
+      "statUnit": "May",
+      "statLabel": "ban starts",
+      "mask": ""
+    },
     {
       "path": "reports/2026-12-08-briefing.html",
       "kind": "report",
