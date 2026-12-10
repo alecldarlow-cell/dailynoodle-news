@@ -1,9 +1,52 @@
 {
-  "built": "2026-12-09T13:41:01.160Z",
-  "today": "2026-12-09",
+  "built": "2026-12-10T01:31:36.985Z",
+  "today": "2026-12-10",
   "timezone": "Europe/London",
-  "count": 189,
+  "count": 190,
   "items": [
+    {
+      "path": "reports/2026-12-10-briefing.html",
+      "kind": "report",
+      "topic": "Briefing",
+      "headline": "The briefing: Thursday 10 December",
+      "standfirst": "73 English universities and colleges are at risk of going bust, the spending watchdog says · Tories and Reform rule out tax rises for social care at Burnham's cross-party talks · The government launches a cyber plan and says Iran was lik…",
+      "date": "2026-12-10",
+      "updated": "",
+      "read": "~3 min",
+      "thumb": "",
+      "stat": "",
+      "statUnit": "",
+      "statLabel": "",
+      "mask": "",
+      "format": "briefing",
+      "stories": [
+        {
+          "id": "uk-university-finances",
+          "h": "73 English universities and colleges are at risk of going bust, the spending watchdog says",
+          "t": "Society"
+        },
+        {
+          "id": "uk-social-care",
+          "h": "Tories and Reform rule out tax rises for social care at Burnham's cross-party talks",
+          "t": "UK politics"
+        },
+        {
+          "id": "uk-cyber-security",
+          "h": "The government launches a cyber plan and says Iran was likely behind a July attack",
+          "t": "UK politics"
+        },
+        {
+          "id": "us-interest-rates",
+          "h": "The US Federal Reserve raises interest rates, ignoring Trump's call for a cut",
+          "t": "Economy"
+        },
+        {
+          "id": "israel-election-2026",
+          "h": "Israel's parliament votes today on Eisenkot's government, which would oust Netanyahu",
+          "t": "World"
+        }
+      ]
+    },
     {
       "path": "reports/2026-12-09-briefing.html",
       "kind": "report",
