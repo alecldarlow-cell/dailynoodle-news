@@ -1,9 +1,67 @@
 {
-  "built": "2026-12-10T15:59:36.664Z",
-  "today": "2026-12-10",
+  "built": "2026-12-11T01:44:17.165Z",
+  "today": "2026-12-11",
   "timezone": "Europe/London",
-  "count": 190,
+  "count": 192,
   "items": [
+    {
+      "path": "reports/2026-12-11-briefing.html",
+      "kind": "report",
+      "topic": "Briefing",
+      "headline": "The briefing: Friday 11 December",
+      "standfirst": "Ministers promise to halve deaths of mothers and babies in England within ten years · Gadi Eisenkot is sworn in as Israel's prime minister, ousting Benjamin Netanyahu · The US Senate votes today on a stopgap bill to keep the government o…",
+      "date": "2026-12-11",
+      "updated": "",
+      "read": "~3 min",
+      "thumb": "",
+      "stat": "",
+      "statUnit": "",
+      "statLabel": "",
+      "mask": "",
+      "format": "briefing",
+      "stories": [
+        {
+          "id": "uk-maternity-safety",
+          "h": "Ministers promise to halve deaths of mothers and babies in England within ten years",
+          "t": "Medicine"
+        },
+        {
+          "id": "israel-election-2026",
+          "h": "Gadi Eisenkot is sworn in as Israel's prime minister, ousting Benjamin Netanyahu",
+          "t": "World"
+        },
+        {
+          "id": "us-government-shutdown",
+          "h": "The US Senate votes today on a stopgap bill to keep the government open",
+          "t": "World"
+        },
+        {
+          "id": "uk-life-expectancy",
+          "h": "Men in Hart can expect to live over nine years longer than men in Blackpool",
+          "t": "Society"
+        },
+        {
+          "id": "uk-public-finances",
+          "h": "A leading think tank says Burnham's 10-year plan must stop public debt rising",
+          "t": "Economy"
+        }
+      ]
+    },
+    {
+      "path": "reports/2026-12-11-maternity-deaths-target.html",
+      "kind": "report",
+      "topic": "Medicine",
+      "headline": "Ministers promise again to halve deaths of mothers and babies in England",
+      "standfirst": "A £70m plan published on Thursday aims to halve maternal deaths, stillbirths and newborn deaths within ten years. The last such target, for 2025, was off track on every measure in the latest figures, and mothers’ deaths rose.",
+      "date": "2026-12-11",
+      "updated": "",
+      "read": "~5 min",
+      "thumb": "",
+      "stat": "+20",
+      "statUnit": "%",
+      "statLabel": "death rate",
+      "mask": ""
+    },
     {
       "path": "reports/2026-12-10-briefing.html",
       "kind": "report",
