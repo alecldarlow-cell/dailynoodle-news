@@ -1,9 +1,52 @@
 {
-  "built": "2026-12-12T16:06:00.054Z",
-  "today": "2026-12-12",
+  "built": "2026-12-13T01:38:33.823Z",
+  "today": "2026-12-13",
   "timezone": "Europe/London",
-  "count": 193,
+  "count": 194,
   "items": [
+    {
+      "path": "reports/2026-12-13-briefing.html",
+      "kind": "report",
+      "topic": "Briefing",
+      "headline": "The briefing: Sunday 13 December",
+      "standfirst": "Burnham promises every community in England a youth club, library and green space by 2036 · Trump says Putin has agreed to two holiday truces and a 3,404-prisoner swap · Burnham lists 54 events where he may have met Manchester City figur…",
+      "date": "2026-12-13",
+      "updated": "",
+      "read": "~2 min",
+      "thumb": "",
+      "stat": "",
+      "statUnit": "",
+      "statLabel": "",
+      "mask": "",
+      "format": "briefing",
+      "stories": [
+        {
+          "id": "uk-plan-for-britain",
+          "h": "Burnham promises every community in England a youth club, library and green space by 2036",
+          "t": "UK politics"
+        },
+        {
+          "id": "ukraine-war",
+          "h": "Trump says Putin has agreed to two holiday truces and a 3,404-prisoner swap",
+          "t": "World"
+        },
+        {
+          "id": "burnham-man-city",
+          "h": "Burnham lists 54 events where he may have met Manchester City figures as mayor",
+          "t": "UK politics"
+        },
+        {
+          "id": "serbia-factory-explosion",
+          "h": "Explosions at a Serbian explosives factory kill 11 people near Belgrade",
+          "t": "World"
+        },
+        {
+          "id": "us-government-shutdown",
+          "h": "Trump signs a stopgap bill that keeps the US government open until 19 March",
+          "t": "World"
+        }
+      ]
+    },
     {
       "path": "reports/2026-12-12-briefing.html",
       "kind": "report",
