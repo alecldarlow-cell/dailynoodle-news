@@ -1,9 +1,52 @@
 {
-  "built": "2026-12-13T15:02:31.507Z",
-  "today": "2026-12-13",
+  "built": "2026-12-14T01:29:56.854Z",
+  "today": "2026-12-14",
   "timezone": "Europe/London",
-  "count": 194,
+  "count": 195,
   "items": [
+    {
+      "path": "reports/2026-12-14-briefing.html",
+      "kind": "report",
+      "topic": "Briefing",
+      "headline": "The briefing: Monday 14 December",
+      "standfirst": "Burnham takes a push for global AI safety rules to the G20 summit in Miami · Business group CBI says dearer energy will slow household spending in 2027 · Closing England's screening gap would find 2,000 more cancers a year, charity says…",
+      "date": "2026-12-14",
+      "updated": "",
+      "read": "~2 min",
+      "thumb": "",
+      "stat": "",
+      "statUnit": "",
+      "statLabel": "",
+      "mask": "",
+      "format": "briefing",
+      "stories": [
+        {
+          "id": "ai-safety",
+          "h": "Burnham takes a push for global AI safety rules to the G20 summit in Miami",
+          "t": "AI"
+        },
+        {
+          "id": "uk-economy-growth",
+          "h": "Business group CBI says dearer energy will slow household spending in 2027",
+          "t": "Economy"
+        },
+        {
+          "id": "cancer-screening-inequality",
+          "h": "Closing England's screening gap would find 2,000 more cancers a year, charity says",
+          "t": "Medicine"
+        },
+        {
+          "id": "ukaea-cyber-incident",
+          "h": "The UK Atomic Energy Authority says a cyber breach of its systems is contained",
+          "t": "Science"
+        },
+        {
+          "id": "israel-election-2026",
+          "h": "Netanyahu supporters clash with police in Tel Aviv over Israel's new government",
+          "t": "World"
+        }
+      ]
+    },
     {
       "path": "reports/2026-12-13-briefing.html",
       "kind": "report",
