@@ -1,9 +1,47 @@
 {
-  "built": "2026-12-14T16:23:33.559Z",
-  "today": "2026-12-14",
+  "built": "2026-12-15T01:37:59.415Z",
+  "today": "2026-12-15",
   "timezone": "Europe/London",
-  "count": 195,
+  "count": 196,
   "items": [
+    {
+      "path": "reports/2026-12-15-briefing.html",
+      "kind": "report",
+      "topic": "Briefing",
+      "headline": "The briefing: Tuesday 15 December",
+      "standfirst": "Britain blames Russia's FSB spy agency for a June cyberattack on its energy sector · MPs debate a bill today that would ban the sale of most new leasehold flats · Trump says Russia and Ukraine will stop fighting from 24 to 26 December ·…",
+      "date": "2026-12-15",
+      "updated": "",
+      "read": "~2 min",
+      "thumb": "",
+      "stat": "",
+      "statUnit": "",
+      "statLabel": "",
+      "mask": "",
+      "format": "briefing",
+      "stories": [
+        {
+          "id": "uk-cyber-security",
+          "h": "Britain blames Russia's FSB spy agency for a June cyberattack on its energy sector",
+          "t": "UK politics"
+        },
+        {
+          "id": "uk-leasehold-reform",
+          "h": "MPs debate a bill today that would ban the sale of most new leasehold flats",
+          "t": "Society"
+        },
+        {
+          "id": "ukraine-war",
+          "h": "Trump says Russia and Ukraine will stop fighting from 24 to 26 December",
+          "t": "World"
+        },
+        {
+          "id": "iran-war",
+          "h": "Iran says five tankers hit mines in the Strait of Hormuz, a claim the US denies",
+          "t": "World"
+        }
+      ]
+    },
     {
       "path": "reports/2026-12-14-briefing.html",
       "kind": "report",
