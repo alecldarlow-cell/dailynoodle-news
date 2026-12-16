@@ -1,9 +1,67 @@
 {
-  "built": "2026-12-15T20:54:19.362Z",
-  "today": "2026-12-15",
+  "built": "2026-12-16T01:46:58.587Z",
+  "today": "2026-12-16",
   "timezone": "Europe/London",
-  "count": 196,
+  "count": 198,
   "items": [
+    {
+      "path": "reports/2026-12-16-briefing.html",
+      "kind": "report",
+      "topic": "Briefing",
+      "headline": "The briefing: Wednesday 16 December",
+      "standfirst": "England’s care system must be rebuilt, not patched up, Casey report says · UK pay growth slows to 3.4%, no longer enough to beat rising prices · Burnham plans a £150 BBC charge on every household, the Times reports · Russia and Ukraine b…",
+      "date": "2026-12-16",
+      "updated": "",
+      "read": "~3 min",
+      "thumb": "",
+      "stat": "",
+      "statUnit": "",
+      "statLabel": "",
+      "mask": "",
+      "format": "briefing",
+      "stories": [
+        {
+          "id": "uk-social-care",
+          "h": "England’s care system must be rebuilt, not patched up, Casey report says",
+          "t": "Society"
+        },
+        {
+          "id": "uk-labour-market",
+          "h": "UK pay growth slows to 3.4%, no longer enough to beat rising prices",
+          "t": "Economy"
+        },
+        {
+          "id": "bbc-licence-fee",
+          "h": "Burnham plans a £150 BBC charge on every household, the Times reports",
+          "t": "UK politics"
+        },
+        {
+          "id": "ukraine-war",
+          "h": "Russia and Ukraine begin the biggest prisoner swap of the war",
+          "t": "World"
+        },
+        {
+          "id": "cancer-screening",
+          "h": "US approves a multi-cancer blood test that missed its main goal in an NHS trial",
+          "t": "Medicine"
+        }
+      ]
+    },
+    {
+      "path": "reports/2026-12-16-casey-social-care-rebuild.html",
+      "kind": "report",
+      "topic": "Society",
+      "headline": "England’s care system must be rebuilt, not patched up, Casey report says",
+      "standfirst": "Council-funded care now reaches 3.6% of over-65s, down from about 8% twenty years ago, Baroness Casey’s commission found on Tuesday. Her report says what is wrong; how to fix it, and who pays, waits until summer 2027.",
+      "date": "2026-12-16",
+      "updated": "",
+      "read": "~5 min",
+      "thumb": "",
+      "stat": "3.6",
+      "statUnit": "%",
+      "statLabel": "get state care",
+      "mask": ""
+    },
     {
       "path": "reports/2026-12-15-briefing.html",
       "kind": "report",
