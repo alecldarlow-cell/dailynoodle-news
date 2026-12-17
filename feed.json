@@ -1,9 +1,67 @@
 {
-  "built": "2026-12-16T12:53:42.809Z",
-  "today": "2026-12-16",
+  "built": "2026-12-17T01:40:13.398Z",
+  "today": "2026-12-17",
   "timezone": "Europe/London",
-  "count": 198,
+  "count": 200,
   "items": [
+    {
+      "path": "reports/2026-12-17-bbc-licence-every-home.html",
+      "kind": "report",
+      "topic": "UK politics",
+      "headline": "Ministers plan to make homes without a TV licence pay for the BBC",
+      "standfirst": "Every household would need a new licence from 2028, whether or not it watches TV, under plans published on Wednesday. Ministers say the 23 million homes that pay now would save at least £30 a year.",
+      "date": "2026-12-17",
+      "updated": "",
+      "read": "~5 min",
+      "thumb": "",
+      "stat": "£150",
+      "statUnit": "",
+      "statLabel": "new yearly fee",
+      "mask": ""
+    },
+    {
+      "path": "reports/2026-12-17-briefing.html",
+      "kind": "report",
+      "topic": "Briefing",
+      "headline": "The briefing: Thursday 17 December",
+      "standfirst": "Ministers confirm every home will need a licence for the BBC from 2028 · UK inflation stays at 3.6% as cheaper petrol offsets dearer food · Burnham takes his ten-year plan for Britain to MPs today · Russia and Ukraine complete the war’s…",
+      "date": "2026-12-17",
+      "updated": "",
+      "read": "~3 min",
+      "thumb": "",
+      "stat": "",
+      "statUnit": "",
+      "statLabel": "",
+      "mask": "",
+      "format": "briefing",
+      "stories": [
+        {
+          "id": "bbc-licence-fee",
+          "h": "Ministers confirm every home will need a licence for the BBC from 2028",
+          "t": "UK politics"
+        },
+        {
+          "id": "uk-inflation",
+          "h": "UK inflation stays at 3.6% as cheaper petrol offsets dearer food",
+          "t": "Economy"
+        },
+        {
+          "id": "uk-plan-for-britain",
+          "h": "Burnham takes his ten-year plan for Britain to MPs today",
+          "t": "UK politics"
+        },
+        {
+          "id": "ukraine-war",
+          "h": "Russia and Ukraine complete the war’s biggest prisoner swap",
+          "t": "World"
+        },
+        {
+          "id": "us-pretti-shooting",
+          "h": "A US border agent is charged with murder over a Minneapolis shooting",
+          "t": "World"
+        }
+      ]
+    },
     {
       "path": "reports/2026-12-16-briefing.html",
       "kind": "report",
