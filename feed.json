@@ -1,9 +1,47 @@
 {
-  "built": "2026-12-17T07:46:51.750Z",
-  "today": "2026-12-17",
+  "built": "2026-12-18T01:29:26.037Z",
+  "today": "2026-12-18",
   "timezone": "Europe/London",
-  "count": 200,
+  "count": 201,
   "items": [
+    {
+      "path": "reports/2026-12-18-briefing.html",
+      "kind": "report",
+      "topic": "Briefing",
+      "headline": "The briefing: Friday 18 December",
+      "standfirst": "Burnham’s ten-year plan would replace the Lords with an elected senate · Bank of England holds interest rates at 4% in a 5–4 vote · Six councils are blocked from raising council tax by up to 150% · Congress overrides Trump’s veto, so the…",
+      "date": "2026-12-18",
+      "updated": "",
+      "read": "~2 min",
+      "thumb": "",
+      "stat": "",
+      "statUnit": "",
+      "statLabel": "",
+      "mask": "",
+      "format": "briefing",
+      "stories": [
+        {
+          "id": "uk-plan-for-britain",
+          "h": "Burnham’s ten-year plan would replace the Lords with an elected senate",
+          "t": "UK politics"
+        },
+        {
+          "id": "uk-interest-rates",
+          "h": "Bank of England holds interest rates at 4% in a 5–4 vote",
+          "t": "Economy"
+        },
+        {
+          "id": "uk-council-tax",
+          "h": "Six councils are blocked from raising council tax by up to 150%",
+          "t": "UK politics"
+        },
+        {
+          "id": "us-epstein-files",
+          "h": "Congress overrides Trump’s veto, so the Epstein files bill becomes law",
+          "t": "World"
+        }
+      ]
+    },
     {
       "path": "reports/2026-12-17-bbc-licence-every-home.html",
       "kind": "report",
