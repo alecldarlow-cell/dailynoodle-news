@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- ==== DN FEED META (the site front page reads these) ==== -->
+<meta name="dn:headline"   content="The briefing: Monday 21 December">
+<meta name="dn:standfirst" content="Tory and Labour peers vow to resist Burnham’s plan to replace the Lords · Burnham says Britain may need ‘millions more’ council homes · US Senate blocks the annual defence bill in a row over the Iran war · Iran will shut government offices on Tuesday to save gas amid a US…">
+<meta name="dn:topic"      content="Briefing">
+<meta name="dn:date"       content="2026-12-21">
+<meta name="dn:kind"       content="report">
+<meta name="dn:format"     content="briefing">
+<meta name="dn:read"       content="~3 min">
+
+<title>The briefing: Monday 21 December — Noodle News</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --canvas:#FCFCFB; --paper:#FFFFFF; --ink:#15171C; --muted:#5F636B;
+    --faint:#9AA0A6; --hair:#E6E6E2; --accent:#1C46C2; --accent-soft:#ECF0FC;
+    --contrast:#E0312A;
+    --display:'Archivo','Helvetica Neue',Arial,sans-serif;
+    --body:'Inter','Helvetica Neue',Arial,sans-serif;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{background:var(--canvas);color:var(--ink);font-family:var(--body);line-height:1.6;
+    -webkit-font-smoothing:antialiased;font-size:17px}
+  .wrap{max-width:720px;margin:0 auto;padding:0 20px 72px}
+  a{color:inherit}
+
+  /* ---------- masthead ---------- */
+  .mast{display:flex;align-items:center;gap:11px;padding:22px 0 14px;border-bottom:2px solid var(--ink)}
+  .mono{width:30px;height:30px;background:var(--accent);color:#fff;font-family:var(--display);
+    font-weight:800;font-size:17px;display:grid;place-content:center;border-radius:4px;letter-spacing:-1px}
+  .word{font-family:var(--display);font-weight:800;font-size:21px;letter-spacing:-.02em}
+  .word b{color:var(--accent)}
+  .mast .kick{margin-left:auto;font-family:var(--body);font-weight:600;font-size:11px;
+    letter-spacing:.08em;text-transform:uppercase;color:var(--faint);text-align:right;line-height:1.5}
+
+  /* ---------- headline ---------- */
+  .head{padding:30px 0 8px}
+  .topic{font-family:var(--body);font-weight:700;font-size:12px;letter-spacing:.12em;
+    text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+  h1{font-family:var(--display);font-weight:800;font-size:clamp(31px,7vw,46px);line-height:1.05;letter-spacing:-.02em}
+  .standfirst{font-size:clamp(17px,2.6vw,20px);color:var(--muted);margin-top:16px;line-height:1.45}
+  .dateline{margin-top:18px;font-size:11.5px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;
+    color:var(--faint);border-top:1px solid var(--hair);border-bottom:1px solid var(--hair);padding:11px 0}
+
+  /* ---------- hero stats ---------- */
+  .herostats{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--hair);
+    border:1px solid var(--hair);margin:26px 0 8px}
+  .hs{background:var(--canvas);padding:18px 14px}
+  .hs .n{font-family:var(--display);font-weight:800;font-size:clamp(28px,7vw,40px);line-height:.95;
+    font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+  .hs .n small{font-size:.36em;font-weight:600;color:var(--muted);letter-spacing:0}
+  .hs .l{font-size:12px;color:var(--muted);margin-top:9px;line-height:1.4}
+  @media(max-width:540px){.herostats{grid-template-columns:1fr 1fr}.hs:last-child{grid-column:1/-1}}
+
+  /* ---------- sections ---------- */
+  .section{margin-top:40px}
+  .eyebrow{font-family:var(--body);font-weight:700;font-size:12px;letter-spacing:.1em;
+    text-transform:uppercase;color:var(--accent);margin-bottom:9px;display:flex;align-items:center;gap:9px}
+  .eyebrow::before{content:"";width:18px;height:2px;background:var(--accent)}
+  h2{font-family:var(--display);font-weight:700;font-size:clamp(22px,4.4vw,28px);line-height:1.12;letter-spacing:-.01em}
+  .section p{margin-top:14px}
+  .section p + p{margin-top:12px}
+
+  /* ---------- exhibit ---------- */
+  .exhibit{margin:26px 0;border:1px solid var(--hair);background:var(--paper);border-radius:6px;overflow:hidden}
+  .ex-head{padding:16px 18px 4px}
+  .ex-num{font-family:var(--display);font-weight:700;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+  .ex-title{font-family:var(--display);font-weight:700;font-size:17px;margin-top:4px;line-height:1.25}
+  .ex-chart{padding:10px 14px 4px}
+  .ex-cap{padding:4px 18px 16px;font-size:12.5px;color:var(--muted);line-height:1.5;
+    border-top:1px solid var(--hair);margin-top:6px;padding-top:12px}
+  .ex-cap b{color:var(--ink);font-weight:600}
+
+  /* ---------- DN chart library styling (real-px responsive SVG) ---------- */
+  .dn-fig{margin:0}
+  .dn-svg{display:block;width:100%;height:auto;overflow:visible}
+  .dn-ax{font-family:var(--body);font-weight:500;fill:var(--faint);font-size:11px}
+  .dn-axlabel{font-family:var(--body);font-weight:600;fill:var(--muted);font-size:11px;letter-spacing:.02em}
+  .dn-clabel{font-family:var(--body);font-weight:600;fill:var(--ink);font-size:12px}
+  .dn-vlabel{font-family:var(--display);font-weight:700;fill:var(--ink);font-size:12.5px;font-variant-numeric:tabular-nums}
+  .dn-endlab{font-family:var(--display);font-weight:700;font-size:12px;font-variant-numeric:tabular-nums}
+  .dn-anno{font-family:var(--body);font-weight:600;fill:var(--ink);font-size:11.5px}
+  .dn-annosub{font-family:var(--body);font-weight:500;fill:var(--faint);font-size:10.5px;letter-spacing:.02em}
+  .dn-strip-name{font-family:var(--body);font-weight:600}
+  .dn-legend{display:flex;flex-wrap:wrap;gap:7px 16px;padding:10px 4px 2px;
+    font-family:var(--body);font-size:12px;color:var(--muted)}
+  .dn-key{display:inline-flex;align-items:center;gap:7px}
+  .dn-key i{width:12px;height:12px;border-radius:2px;display:inline-block;flex:0 0 auto}
+  .dn-sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;
+    clip:rect(0,0,0,0);white-space:nowrap;border:0}
+  /* sankey: labels keep a paper halo so they stay legible over flow ribbons */
+  .dn-nodelabel{paint-order:stroke;stroke:var(--paper);stroke-width:3px;stroke-linejoin:round}
+  .dn-flow{transition:fill-opacity .15s ease}
+  .dn-flow:hover{fill-opacity:.72}
+  @media(prefers-reduced-motion:reduce){.dn-flow{transition:none}}
+
+  /* ---------- callout ---------- */
+  .callout{margin:24px 0;background:var(--accent-soft);border-left:3px solid var(--accent);
+    padding:16px 18px;border-radius:0 6px 6px 0;font-size:16px}
+  .callout b{font-weight:700}
+
+  /* ---------- inline citation + source tiers ---------- */
+  sup.cite{font-family:var(--body);font-weight:700;font-size:.64em;line-height:0;margin-left:1px}
+  sup.cite a{color:var(--accent);text-decoration:none;padding:0 1px}
+  sup.cite a:hover{text-decoration:underline}
+  .tier{display:inline-block;font-family:var(--body);font-weight:700;font-size:10px;letter-spacing:.04em;
+    padding:1px 5px;border-radius:3px;vertical-align:middle;margin-right:7px}
+  .tier.t1{background:#E6EDFB;color:#1740A6}
+  .tier.t2{background:#EAF3EC;color:#1C6B3A}
+  .tier.t3{background:#F1EEE6;color:#7A6A36}
+
+  /* ---------- "what we don't know" ---------- */
+  .unknowns{margin:24px 0;border:1px dashed var(--faint);border-radius:6px;padding:15px 18px;background:#fff}
+  .unknowns .h{font-family:var(--body);font-weight:700;font-size:12px;letter-spacing:.08em;
+    text-transform:uppercase;color:var(--muted);margin-bottom:7px}
+  .unknowns p{font-size:14.5px;color:var(--muted);margin:0}
+
+  /* ---------- positions (contested only) ---------- */
+  .positions{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px}
+  @media(max-width:560px){.positions{grid-template-columns:1fr}}
+  .pos{border:1px solid var(--hair);border-radius:6px;padding:16px;background:var(--paper)}
+  .pos .tag{font-family:var(--body);font-weight:700;font-size:11px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:8px}
+  .pos.case .tag{color:var(--accent)} .pos.counter .tag{color:var(--contrast)}
+  .pos p{font-size:14.5px;color:var(--ink)}
+  .pos .kind{font-size:11px;color:var(--faint);font-weight:600;text-transform:uppercase;letter-spacing:.06em;margin-top:10px}
+
+  /* ---------- stat band ---------- */
+  .statband{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--hair);border:1px solid var(--hair);margin-top:24px}
+  .statband .c{background:var(--paper);padding:16px 14px}
+  .statband .c .n{font-family:var(--display);font-weight:800;font-size:clamp(22px,5vw,30px);line-height:.95;font-variant-numeric:tabular-nums}
+  .statband .c .l{font-size:11px;color:var(--muted);margin-top:7px;line-height:1.35}
+  @media(max-width:560px){.statband{grid-template-columns:1fr 1fr}}
+
+  /* ---------- caveat card ---------- */
+  .caveat{margin-top:18px;border:1px solid var(--hair);border-left:3px solid var(--faint);
+    border-radius:0 6px 6px 0;padding:14px 16px;background:#fff;font-size:14px;color:var(--muted)}
+  .caveat b{color:var(--ink);font-weight:600}
+
+  /* ---------- appendix table ---------- */
+  .appx{margin-top:18px;border:1px solid var(--hair);border-radius:6px;overflow-x:auto}
+  table.tbl{width:100%;border-collapse:collapse;font-size:13.5px;min-width:460px}
+  table.tbl th{text-align:left;font-family:var(--body);font-weight:700;font-size:10.5px;letter-spacing:.06em;
+    text-transform:uppercase;color:var(--accent);padding:11px 12px;border-bottom:1px solid var(--hair);background:#fbfbfa}
+  table.tbl td{padding:9px 12px;border-bottom:1px solid var(--hair)}
+  table.tbl td.num{text-align:right;font-variant-numeric:tabular-nums;color:var(--muted)}
+  table.tbl tr:last-child td{border-bottom:none}
+
+  /* ---------- go deeper ---------- */
+  .more{margin-top:18px;list-style:none;border-top:1px solid var(--hair)}
+  .more li{padding:13px 0;border-bottom:1px solid var(--hair);display:flex;gap:12px;align-items:baseline;font-size:15px;color:var(--muted)}
+  .more li::before{content:"\2192";color:var(--accent);font-weight:700}
+  .more li b{color:var(--ink);font-weight:600}
+
+  /* ---------- footer ---------- */
+  .foot{margin-top:46px;border-top:2px solid var(--ink);padding-top:16px;font-size:12px;line-height:1.7;color:var(--muted)}
+  .foot b{color:var(--ink);font-weight:700}
+  .foot .fm{margin-bottom:9px}
+  .foot ol{margin:4px 0 9px 0;padding-left:20px}
+  .foot ol li{margin-bottom:4px}
+  .foot .ver{font-size:11px;color:var(--faint);letter-spacing:.03em}
+
+  @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+<style>
+  /* the briefing (toolchain/dn-briefing.js) */
+  .bi{margin-top:30px;padding-top:22px;border-top:1px solid var(--hair)}
+  .bi:first-of-type{border-top:0;padding-top:0}
+  .bi h2{font-family:var(--display);font-weight:800;font-size:clamp(21px,4.6vw,25px);line-height:1.2;letter-spacing:-.01em;margin:6px 0 10px}
+  .bi p{margin-top:10px}
+  .bi .bnew{color:var(--accent)}
+  .bi .bdeep a{font-weight:700;color:var(--accent);text-decoration:none}
+  .bi .bsrc{font-size:13.5px;color:var(--muted)}
+  .bi .bsrc a{color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="mast">
+    <div class="mono">DN</div>
+    <div class="word">Noodle<b>News</b></div>
+    <div class="kick">BRIEFING<br>21 DEC 2026</div>
+  </header>
+
+  <div class="head">
+    <div class="topic">Briefing &middot; 5 stories</div>
+    <h1>The briefing: Monday 21 December</h1>
+    <p class="standfirst">Five stories worth knowing today, in plain English: what happened, why it matters and what comes next.</p>
+    <div class="dateline">Noodle News desk &middot; reading time ~3 min</div>
+  </div>
+
+  <section class="section bi" id="uk-plan-for-britain" data-story="uk-plan-for-britain">
+    <div class="eyebrow">1 · UK politics</div>
+    <h2>Tory and Labour peers vow to resist Burnham’s plan to replace the Lords</h2>
+    <p class="bnew"><b>New today:</b> Peers in both main parties now say they will fight the plan, and Reform UK has joined calls for a leak inquiry.</p>
+    <p>Labour peers are preparing a campaign against the plan, LBC reports, and some say they were not told about it. Senior Tories have vowed ‘guerrilla warfare’, and one Tory peer told the Times they would talk at length to delay the bill. The Conservatives and Reform UK have written to ministers seeking an inquiry into anonymous briefings against the King.</p>
+    <p><b>Why it matters:</b> The Lords can delay a bill for up to a year but cannot block it. So resistance could slow Burnham’s plan for an elected senate by 2030.</p>
+    <p><b>What next:</b> Burnham says the law to replace the Lords will be put forward in this Parliament.</p>
+    <p class="bsrc">Sources: <a href="https://www.lbc.co.uk/article/andy-burnham-palace-row-house-of-lords-king-labour-peers-5HjdpjC_2/">LBC</a> · <a href="https://www.itv.com/news/2026-12-20/tories-and-reform-pressure-government-over-unauthorised-briefings-against-king">ITV News</a></p>
+  </section>
+
+  <section class="section bi" id="uk-social-housing" data-story="uk-social-housing">
+    <div class="eyebrow">2 · Society</div>
+    <h2>Burnham says Britain may need ‘millions more’ council homes</h2>
+    <p>Visiting a housing development in Southall, west London, on Friday, the Prime Minister said the housing benefit system ‘doesn’t make sense for anybody’. His ten-year plan, published on Thursday, promises £60bn for council house building, including £20bn of new money.</p>
+    <p><b>Why it matters:</b> Britain is on track to spend a record £39bn on housing support this year. Some 136,000 households, including 179,000 children, live in temporary accommodation.</p>
+    <p><b>What next:</b> Burnham says he will push a plan to fast-track buying homes that landlords will not bring up to a decent standard.</p>
+    <p class="bsrc">Sources: <a href="https://www.lbc.co.uk/article/burnham-says-britain-may-need-millions-more-council-homes-5HjdphX_2/">LBC</a> · <a href="https://uk.news.yahoo.com/burnham-says-country-may-millions-070623741.html">PA Media, via Yahoo News</a></p>
+  </section>
+
+  <section class="section bi" id="us-defence-bill" data-story="us-defence-bill">
+    <div class="eyebrow">3 · World</div>
+    <h2>US Senate blocks the annual defence bill in a row over the Iran war</h2>
+    <p>Senators voted 56 to 42 on Sunday to advance the $1.15tn defence policy bill, four short of the 60 needed. Most Democrats voted no because it did not cut off funding for ‘offensive operations’ against Iran. Congress has passed the bill every year for 65 years.</p>
+    <p><b>Why it matters:</b> The bill sets pay rises for US troops, which are now unresolved, and funds weapons programmes. Democrats want to limit a war Trump began without Congress’s approval.</p>
+    <p><b>What next:</b> Democrats take control of both houses of Congress on 3 January and plan to bring the bill back that month.</p>
+    <p class="bsrc">Sources: <a href="https://www.arabnews.pk/world/us-defense-spending-bill-stalls-in-senate-leaving-it-for-democratic-controlled-congress-3010601">Reuters, via Arab News</a> · <a href="https://www.cbsnews.com/news/senate-fisa-ndaa-iran-war/">CBS News</a> · <a href="https://www.yahoo.com/news/politics/articles/u-spy-powers-set-temporary-151215923.html">AP, via Yahoo News</a></p>
+  </section>
+
+  <section class="section bi" id="iran-war" data-story="iran-war">
+    <div class="eyebrow">4 · World</div>
+    <h2>Iran will shut government offices on Tuesday to save gas amid a US blockade</h2>
+    <p>Iran’s cabinet ordered all government offices and state-run centres to close on Tuesday ‘to conserve energy’, state TV said on Sunday. School and university classes will move online. Iran has ordered two similar shutdowns in recent weeks.</p>
+    <p><b>Why it matters:</b> Nearly all Iran’s power plants and heating run on gas, which is short partly because of war damage to its energy sites. A US naval blockade also limits its oil exports.</p>
+    <p><b>What next:</b> Iran’s new oil minister, approved by parliament on Sunday, says over 80% of lost production capacity will be restored within 48 hours.</p>
+    <p class="bsrc">Sources: <a href="https://www.yahoo.com/news/world/articles/iran-orders-one-day-government-140905533.html">AFP, via Yahoo News</a> · <a href="https://www.humenglish.com/news/1000887/iran-to-shut-govt-offices-for-one-day-amid-fuel-shortages-oil-export-curbs">Reuters and AFP, via HUM News</a></p>
+  </section>
+
+  <section class="section bi" id="uk-christmas-travel" data-story="uk-christmas-travel">
+    <div class="eyebrow">5 · Society</div>
+    <h2>RAC expects leisure car trips to peak on 23 December and Christmas Eve</h2>
+    <p>The RAC expects 34.9 million leisure car trips from Thursday 17 December to Christmas Eve, the second highest since 2013 after last year’s 37.5 million. It forecasts 4.2 million trips on each of the two peak days. Petrol costs about 13p a litre more than a year ago, largely because of the Iran war.</p>
+    <p><b>Why it matters:</b> The RAC says early morning and late evening are the best times to drive. Rail closures add pressure: no trains run on Christmas Day, and Birmingham New Street closes from Christmas Eve to 28 December.</p>
+    <p><b>What next:</b> From 27 December until early January, most trains between London and Wales or the west of England will start or finish at Reading.</p>
+    <p class="bsrc">Sources: <a href="https://www.irishnews.com/news/uk/traffic-alert-as-christmas-getaway-forecast-to-be-second-busiest-on-record-QNAQQHS33BL3JDGJ3QMKPHCZBA/">PA Media, via The Irish News</a> · <a href="https://www.aol.co.uk/articles/traffic-uk-roads-expected-peak-050001000.html">The Guardian, via AOL</a></p>
+  </section>
+
+  <div class="foot">
+    <div class="fm"><b>How this is made.</b> Each item is drawn from the sources linked under it, published on the record; nothing here is our own reporting. Our full pieces, where linked, carry the detail and the method.</div>
+    <div class="fm">Researched, written and checked by an AI system working to the Noodle News standards; edited and published by the Noodle News editor.</div>
+    <div class="fm"><b>Corrections.</b> None. Material corrections will be logged here with date.</div>
+  </div>
+
+</div>
+</body>
+</html>
