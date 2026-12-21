@@ -1,9 +1,52 @@
 {
-  "built": "2026-12-20T07:06:43.561Z",
-  "today": "2026-12-20",
+  "built": "2026-12-21T01:33:03.270Z",
+  "today": "2026-12-21",
   "timezone": "Europe/London",
-  "count": 203,
+  "count": 204,
   "items": [
+    {
+      "path": "reports/2026-12-21-briefing.html",
+      "kind": "report",
+      "topic": "Briefing",
+      "headline": "The briefing: Monday 21 December",
+      "standfirst": "Tory and Labour peers vow to resist Burnham’s plan to replace the Lords · Burnham says Britain may need ‘millions more’ council homes · US Senate blocks the annual defence bill in a row over the Iran war · Iran will shut government offic…",
+      "date": "2026-12-21",
+      "updated": "",
+      "read": "~3 min",
+      "thumb": "",
+      "stat": "",
+      "statUnit": "",
+      "statLabel": "",
+      "mask": "",
+      "format": "briefing",
+      "stories": [
+        {
+          "id": "uk-plan-for-britain",
+          "h": "Tory and Labour peers vow to resist Burnham’s plan to replace the Lords",
+          "t": "UK politics"
+        },
+        {
+          "id": "uk-social-housing",
+          "h": "Burnham says Britain may need ‘millions more’ council homes",
+          "t": "Society"
+        },
+        {
+          "id": "us-defence-bill",
+          "h": "US Senate blocks the annual defence bill in a row over the Iran war",
+          "t": "World"
+        },
+        {
+          "id": "iran-war",
+          "h": "Iran will shut government offices on Tuesday to save gas amid a US blockade",
+          "t": "World"
+        },
+        {
+          "id": "uk-christmas-travel",
+          "h": "RAC expects leisure car trips to peak on 23 December and Christmas Eve",
+          "t": "Society"
+        }
+      ]
+    },
     {
       "path": "reports/2026-12-20-briefing.html",
       "kind": "report",
