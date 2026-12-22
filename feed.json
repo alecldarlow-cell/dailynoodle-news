@@ -1,9 +1,52 @@
 {
-  "built": "2026-12-21T07:54:58.709Z",
-  "today": "2026-12-21",
+  "built": "2026-12-22T01:39:50.275Z",
+  "today": "2026-12-22",
   "timezone": "Europe/London",
-  "count": 204,
+  "count": 205,
   "items": [
+    {
+      "path": "reports/2026-12-22-briefing.html",
+      "kind": "report",
+      "topic": "Briefing",
+      "headline": "The briefing: Tuesday 22 December",
+      "standfirst": "Burnham vows action against those in government who briefed against the King · Burnham says his Christmas promise to England’s rough sleepers has been met · Shops report falling sales in December as Christmas demand disappoints · UN Secu…",
+      "date": "2026-12-22",
+      "updated": "",
+      "read": "~3 min",
+      "thumb": "",
+      "stat": "",
+      "statUnit": "",
+      "statLabel": "",
+      "mask": "",
+      "format": "briefing",
+      "stories": [
+        {
+          "id": "uk-plan-for-britain",
+          "h": "Burnham vows action against those in government who briefed against the King",
+          "t": "UK politics"
+        },
+        {
+          "id": "uk-rough-sleeping",
+          "h": "Burnham says his Christmas promise to England’s rough sleepers has been met",
+          "t": "Society"
+        },
+        {
+          "id": "uk-retail-sales",
+          "h": "Shops report falling sales in December as Christmas demand disappoints",
+          "t": "Economy"
+        },
+        {
+          "id": "un-secretary-general",
+          "h": "UN Security Council picks Catherine Pollard as a caretaker secretary-general",
+          "t": "World"
+        },
+        {
+          "id": "iran-war",
+          "h": "Two ships catch fire after being hit by projectiles in the Strait of Hormuz",
+          "t": "World"
+        }
+      ]
+    },
     {
       "path": "reports/2026-12-21-briefing.html",
       "kind": "report",
