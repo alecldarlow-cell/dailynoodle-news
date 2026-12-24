@@ -1,9 +1,67 @@
 {
-  "built": "2026-12-23T07:51:44.935Z",
-  "today": "2026-12-23",
+  "built": "2026-12-24T01:47:16.389Z",
+  "today": "2026-12-24",
   "timezone": "Europe/London",
-  "count": 206,
+  "count": 208,
   "items": [
+    {
+      "path": "reports/2026-12-24-briefing.html",
+      "kind": "report",
+      "topic": "Briefing",
+      "headline": "The briefing: Thursday 24 December",
+      "standfirst": "Russia and Ukraine begin a 48-hour Christmas ceasefire after strikes on Kyiv · UK household incomes per person stopped growing over the summer · Tougher rules for water firms could cost the public finances £4bn, No 10 is told · Altria an…",
+      "date": "2026-12-24",
+      "updated": "",
+      "read": "~2 min",
+      "thumb": "",
+      "stat": "",
+      "statUnit": "",
+      "statLabel": "",
+      "mask": "",
+      "format": "briefing",
+      "stories": [
+        {
+          "id": "ukraine-war",
+          "h": "Russia and Ukraine begin a 48-hour Christmas ceasefire after strikes on Kyiv",
+          "t": "World"
+        },
+        {
+          "id": "uk-economy-growth",
+          "h": "UK household incomes per person stopped growing over the summer",
+          "t": "Economy"
+        },
+        {
+          "id": "uk-water-regulation",
+          "h": "Tougher rules for water firms could cost the public finances £4bn, No 10 is told",
+          "t": "Economy"
+        },
+        {
+          "id": "imperial-brands-takeover",
+          "h": "Altria and Japan Tobacco make a ‘final’ £40-a-share offer for Imperial Brands",
+          "t": "Economy"
+        },
+        {
+          "id": "clint-eastwood",
+          "h": "Clint Eastwood, star of Dirty Harry and director of Unforgiven, dies at 96",
+          "t": "Society"
+        }
+      ]
+    },
+    {
+      "path": "reports/2026-12-24-lords-senate-plan.html",
+      "kind": "report",
+      "topic": "UK politics",
+      "headline": "Burnham’s plan to abolish the Lords leaves the Senate’s key details open",
+      "standfirst": "The House of Lords has 792 members eligible to sit, none of them elected. Burnham’s ten-year plan would put a Senate drawn from general election votes in its place, but does not yet say how big it will be or what it can do.",
+      "date": "2026-12-24",
+      "updated": "",
+      "read": "~5 min",
+      "thumb": "",
+      "stat": "792",
+      "statUnit": "",
+      "statLabel": "eligible peers",
+      "mask": ""
+    },
     {
       "path": "reports/2026-12-23-briefing.html",
       "kind": "report",
