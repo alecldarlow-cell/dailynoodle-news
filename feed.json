@@ -1,9 +1,52 @@
 {
-  "built": "2026-12-24T07:53:20.154Z",
-  "today": "2026-12-24",
+  "built": "2026-12-25T01:29:10.437Z",
+  "today": "2026-12-25",
   "timezone": "Europe/London",
-  "count": 208,
+  "count": 209,
   "items": [
+    {
+      "path": "reports/2026-12-25-briefing.html",
+      "kind": "report",
+      "topic": "Briefing",
+      "headline": "The briefing: Friday 25 December",
+      "standfirst": "Russia and Ukraine accuse each other of breaking the Christmas ceasefire · Flu patients in England’s hospitals fall by 9% after a record week · The Met Office gives Christmas Day a 30% chance of beating its 1920 heat record · Imperial Br…",
+      "date": "2026-12-25",
+      "updated": "",
+      "read": "~3 min",
+      "thumb": "",
+      "stat": "",
+      "statUnit": "",
+      "statLabel": "",
+      "mask": "",
+      "format": "briefing",
+      "stories": [
+        {
+          "id": "ukraine-war",
+          "h": "Russia and Ukraine accuse each other of breaking the Christmas ceasefire",
+          "t": "World"
+        },
+        {
+          "id": "nhs-winter-flu",
+          "h": "Flu patients in England’s hospitals fall by 9% after a record week",
+          "t": "Medicine"
+        },
+        {
+          "id": "uk-christmas-weather",
+          "h": "The Met Office gives Christmas Day a 30% chance of beating its 1920 heat record",
+          "t": "Science"
+        },
+        {
+          "id": "imperial-brands-takeover",
+          "h": "Imperial Brands’ board says it would back a £30.2bn takeover by US and Japanese rivals",
+          "t": "Economy"
+        },
+        {
+          "id": "kings-christmas-broadcast",
+          "h": "The King’s Christmas message, filmed at his Highgrove home for the first time, airs at 3pm",
+          "t": "Society"
+        }
+      ]
+    },
     {
       "path": "reports/2026-12-24-briefing.html",
       "kind": "report",
