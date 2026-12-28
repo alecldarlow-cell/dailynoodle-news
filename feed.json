@@ -1,9 +1,52 @@
 {
-  "built": "2026-12-27T07:48:00.305Z",
-  "today": "2026-12-27",
+  "built": "2026-12-28T01:39:23.421Z",
+  "today": "2026-12-28",
   "timezone": "Europe/London",
-  "count": 211,
+  "count": 212,
   "items": [
+    {
+      "path": "reports/2026-12-28-briefing.html",
+      "kind": "report",
+      "topic": "Briefing",
+      "headline": "The briefing: Monday 28 December",
+      "standfirst": "Suspected Russian fake GPS signals hit UK airlines’ flights 2,355 times this year · Police chiefs want powers to suspend drug-drivers’ licences at the roadside · Israel kills Hezbollah’s military chief in a strike just south of Beirut ·…",
+      "date": "2026-12-28",
+      "updated": "",
+      "read": "~3 min",
+      "thumb": "",
+      "stat": "",
+      "statUnit": "",
+      "statLabel": "",
+      "mask": "",
+      "format": "briefing",
+      "stories": [
+        {
+          "id": "uk-flights-gps-spoofing",
+          "h": "Suspected Russian fake GPS signals hit UK airlines’ flights 2,355 times this year",
+          "t": "UK politics"
+        },
+        {
+          "id": "uk-drug-driving",
+          "h": "Police chiefs want powers to suspend drug-drivers’ licences at the roadside",
+          "t": "Society"
+        },
+        {
+          "id": "israel-hezbollah",
+          "h": "Israel kills Hezbollah’s military chief in a strike just south of Beirut",
+          "t": "World"
+        },
+        {
+          "id": "serbia-election",
+          "h": "Serbia elects a professor backed by student protesters as president, early results show",
+          "t": "World"
+        },
+        {
+          "id": "us-china-chip-controls",
+          "h": "Trump refuses to sign the China chip bill but lets it become law on 1 January",
+          "t": "AI"
+        }
+      ]
+    },
     {
       "path": "reports/2026-12-27-briefing.html",
       "kind": "report",
