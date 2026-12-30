@@ -1,9 +1,52 @@
 {
-  "built": "2026-12-29T08:50:11.546Z",
-  "today": "2026-12-29",
+  "built": "2026-12-30T01:40:09.345Z",
+  "today": "2026-12-30",
   "timezone": "Europe/London",
-  "count": 213,
+  "count": 214,
   "items": [
+    {
+      "path": "reports/2026-12-30-briefing.html",
+      "kind": "report",
+      "topic": "Briefing",
+      "headline": "The briefing: Wednesday 30 December",
+      "standfirst": "Burnham says Britain has seen no evidence to justify the US strike on Cuba · Heavy snow showers threaten disruption across much of Scotland on Wednesday · Russian missiles hit Kyiv hours before a 48-hour New Year truce begins · Drone kil…",
+      "date": "2026-12-30",
+      "updated": "",
+      "read": "~3 min",
+      "thumb": "",
+      "stat": "",
+      "statUnit": "",
+      "statLabel": "",
+      "mask": "",
+      "format": "briefing",
+      "stories": [
+        {
+          "id": "us-cuba-strike",
+          "h": "Burnham says Britain has seen no evidence to justify the US strike on Cuba",
+          "t": "UK politics"
+        },
+        {
+          "id": "uk-winter-weather",
+          "h": "Heavy snow showers threaten disruption across much of Scotland on Wednesday",
+          "t": "Society"
+        },
+        {
+          "id": "ukraine-war",
+          "h": "Russian missiles hit Kyiv hours before a 48-hour New Year truce begins",
+          "t": "World"
+        },
+        {
+          "id": "iran-war",
+          "h": "Drone kills an Indian sailor as ships are attacked in the Strait of Hormuz",
+          "t": "World"
+        },
+        {
+          "id": "russia-finland-missile",
+          "h": "Putin admits a missile shot down over Finland was Russian, blaming a fault",
+          "t": "World"
+        }
+      ]
+    },
     {
       "path": "reports/2026-12-29-briefing.html",
       "kind": "report",
