@@ -1,15 +1,15 @@
 {
-  "built": "2026-12-31T01:38:57.897Z",
+  "built": "2026-12-31T01:47:44.037Z",
   "today": "2026-12-31",
   "timezone": "Europe/London",
-  "count": 215,
+  "count": 216,
   "items": [
     {
       "path": "reports/2026-12-31-briefing.html",
       "kind": "report",
       "topic": "Briefing",
       "headline": "The briefing: Thursday 31 December",
-      "standfirst": "Workers can claim unfair dismissal after six months, not two years, from Friday · Nick Park is knighted and Dame Sarah Storey rises to Dame Grand Cross in New Year Honours · Snow and gales from Storm Eric threaten New Year’s Day in Engla…",
+      "standfirst": "Employees can claim unfair dismissal after six months, not two years, from Friday · Nick Park is knighted and Dame Sarah Storey rises to Dame Grand Cross in New Year Honours · Snow and gales from Storm Eric threaten New Year’s Day in Eng…",
       "date": "2026-12-31",
       "updated": "",
       "read": "~3 min",
@@ -22,7 +22,7 @@
       "stories": [
         {
           "id": "uk-employment-rights",
-          "h": "Workers can claim unfair dismissal after six months, not two years, from Friday",
+          "h": "Employees can claim unfair dismissal after six months, not two years, from Friday",
           "t": "Economy"
         },
         {
@@ -46,6 +46,21 @@
           "t": "World"
         }
       ]
+    },
+    {
+      "path": "reports/2026-12-31-unfair-dismissal-six-months.html",
+      "kind": "report",
+      "topic": "Economy",
+      "headline": "Employees can claim unfair dismissal after six months in a job from 1 January",
+      "standfirst": "About 6.3 million employees in England, Scotland and Wales gain the right as the qualifying period falls from two years, the government says. The cap on compensation also goes, though the typical award is a small fraction of it.",
+      "date": "2026-12-31",
+      "updated": "",
+      "read": "~5 min",
+      "thumb": "",
+      "stat": "6.3",
+      "statUnit": "m",
+      "statLabel": "employees",
+      "mask": ""
     },
     {
       "path": "reports/2026-12-30-briefing.html",
