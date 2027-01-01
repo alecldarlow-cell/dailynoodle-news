@@ -1,9 +1,52 @@
 {
-  "built": "2026-12-31T08:36:57.697Z",
-  "today": "2026-12-31",
+  "built": "2027-01-01T01:34:23.275Z",
+  "today": "2027-01-01",
   "timezone": "Europe/London",
-  "count": 216,
+  "count": 217,
   "items": [
+    {
+      "path": "reports/2027-01-01-briefing.html",
+      "kind": "report",
+      "topic": "Briefing",
+      "headline": "The briefing: Friday 1 January",
+      "standfirst": "Shops can no longer sell tobacco to anyone born on or after 1 January 2009 · Burnham makes living costs his focus for 2027 as energy bills rise by 26% · Storm Eric brings snow and gales on New Year’s Day as cold alerts are raised · Russi…",
+      "date": "2027-01-01",
+      "updated": "",
+      "read": "~3 min",
+      "thumb": "",
+      "stat": "",
+      "statUnit": "",
+      "statLabel": "",
+      "mask": "",
+      "format": "briefing",
+      "stories": [
+        {
+          "id": "uk-smoke-free-generation",
+          "h": "Shops can no longer sell tobacco to anyone born on or after 1 January 2009",
+          "t": "Medicine"
+        },
+        {
+          "id": "energy-bills",
+          "h": "Burnham makes living costs his focus for 2027 as energy bills rise by 26%",
+          "t": "UK politics"
+        },
+        {
+          "id": "uk-winter-weather",
+          "h": "Storm Eric brings snow and gales on New Year’s Day as cold alerts are raised",
+          "t": "Society"
+        },
+        {
+          "id": "ukraine-war",
+          "h": "Russia and Ukraine’s New Year truce largely holds as both sides allege breaches",
+          "t": "World"
+        },
+        {
+          "id": "iran-war",
+          "h": "Attacks struck 22 ships in the Strait of Hormuz in December, a naval monitor says",
+          "t": "World"
+        }
+      ]
+    },
     {
       "path": "reports/2026-12-31-briefing.html",
       "kind": "report",
